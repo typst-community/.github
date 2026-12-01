@@ -7,7 +7,7 @@
     <div>
       <a href="https://github.com/typst-community/.github/blob/main/CODE_OF_CONDUCT.md">📖 Code of Conduct</a>
       <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
-      <a href="https://github.com/typst-community/org">✨ Manifest</a>      
+      <a href="https://typst-community.github.io/org">✨ Manifest</a>
       <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
       <a href="https://github.com/typst-community/org/blob/main/GOVERNANCE.md">🏛️ Governance</a>
       <br />
